@@ -1,9 +1,22 @@
 var menuToggle = document.getElementById('menu-toggle');
-var menuLista = document.getElementById('menu-lista');
+var menuLateral = document.getElementById('menu-lateral');
 
-if (menuToggle && menuLista) {
+if (menuToggle && menuLateral) {
   menuToggle.addEventListener('click', function () {
-    menuLista.classList.toggle('aberto');
+    var aberto = menuLateral.classList.toggle('aberto');
+    menuToggle.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    menuToggle.textContent = aberto ? '\u00d7' : '\u2630';
+  });
+
+  menuLateral.addEventListener('keydown', function (evento) {
+    if (evento.key === 'Escape' && menuLateral.classList.contains('aberto')) {
+      menuLateral.classList.remove('aberto');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Abrir menu');
+      menuToggle.textContent = '\u2630';
+      menuToggle.focus();
+    }
   });
 }
 

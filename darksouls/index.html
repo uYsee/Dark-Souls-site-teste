@@ -3,67 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dark Souls - Página Inicial</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Dark Souls Archive</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sidebar.css">
+  <link rel="stylesheet" href="styles/home.css">
 </head>
-<body>
+<body data-section="home">
 
-  <!-- Menu de navegação -->
-  <header>
-    <nav class="menu">
-      <span class="logo">DARK SOULS</span>
-      <button class="menu-toggle" id="menu-toggle">&#9776;</button>
-      <ul class="menu-lista" id="menu-lista">
-        <li><a href="index.html" class="ativo">Início</a></li>
-        <li><a href="ds1.html">Dark Souls 1</a></li>
-        <li><a href="ds2.html">Dark Souls 2</a></li>
-        <li><a href="ds3.html">Dark Souls 3</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div id="sidebar-root"></div>
 
-  <!-- Banner principal -->
-  <section class="banner">
-    <img src="img/anorlondo.jpg" alt="Fogueira (bonfire) com espada cravada">
+  <section class="banner home-hero">
+    <img src="img/decor/anorlondo.jpg" alt="Cenário de Anor Londo sob a luz do entardecer">
     <div class="banner-texto">
-      <h1>A História dos Dark Souls</h1>
+      <p class="hero-kicker">UMA JORNADA ATRAVÉS DAS ERAS</p>
+      <h1>A chama nunca se apaga.</h1>
+      <p class="hero-intro">Explore a trilogia Dark Souls: seus reinos esquecidos, personagens marcantes e os ciclos que moldam cada era.</p>
+      <a href="#trilogia" class="botao hero-cta">Iniciar jornada <span aria-hidden="true">&rarr;</span></a>
     </div>
   </section>
 
-  <main class="container">
+  <main class="home-content">
 
-    <h2>Escolha qual história deseja explorar</h2>
-    <p>Clique em uma das imagens abaixo para ver os detalhes e a história de cada jogo.</p>
+    <section class="intro-franquia" aria-labelledby="sobre-trilogia">
+      <p class="section-kicker">UM UNIVERSO EM RUÍNAS</p>
+      <h2 id="sobre-trilogia">Três eras. Uma chama. Infinitas escolhas.</h2>
+      <p>Este arquivo reúne a narrativa, os personagens e os momentos decisivos de Dark Souls I, II e III. Percorra a história de cada reino, conheça suas figuras centrais e descubra como a luta entre fogo e escuridão atravessa gerações.</p>
+    </section>
 
-    <!-- Links em imagem para as páginas dos jogos -->
-    <div class="cards">
+    <section id="trilogia" class="trilogia-section">
+      <p class="section-kicker">ESCOLHA SEU DESTINO</p>
+      <h2>Explore a trilogia</h2>
+      <p>Cada jogo revela uma nova terra e uma interpretação diferente do ciclo.</p>
+      <div class="cards">
       <div class="card">
-        <a href="ds1.html">
-          <img src="img/ds1.jpg" alt="Cavaleiro nas ruínas de Lordran">
+        <a href="history.html?history=ds1&amp;classes=ds1">
+          <img src="img/games/ds1/cover.jpg" alt="Arte de capa de Dark Souls I">
         </a>
-        <h3>Dark Souls 1</h3>
+        <h3>Dark Souls I</h3>
         <p>O original de 2011. Explore o reino de Lordran e descubra a maldição dos mortos-vivos.</p>
-        <a href="ds1.html" class="botao">Ver detalhes</a>
+        <a href="history.html?history=ds1&amp;classes=ds1" class="botao">Explorar Lordran</a>
       </div>
 
       <div class="card">
-        <a href="ds2.html">
-          <img src="img/ds2.jpg" alt="Cavaleiro observando o reino de Drangleic">
+        <a href="history.html?history=ds2&amp;classes=ds1">
+          <img src="img/games/ds2/cover.jpg" alt="Arte de capa de Dark Souls II">
         </a>
-        <h3>Dark Souls 2</h3>
+        <h3>Dark Souls II</h3>
         <p>Lançado em 2014. Viaje por Drangleic em busca de uma cura para a maldição.</p>
-        <a href="ds2.html" class="botao">Ver detalhes</a>
+        <a href="history.html?history=ds2&amp;classes=ds1" class="botao">Explorar Drangleic</a>
       </div>
 
       <div class="card">
-        <a href="ds3.html">
-          <img src="img/ds3.jpg" alt="Cavaleiro diante da catedral em chamas de Lothric">
+        <a href="history.html?history=ds3&amp;classes=ds1">
+          <img src="img/games/ds3/cover.jpg" alt="Arte de capa de Dark Souls III">
         </a>
-        <h3>Dark Souls 3</h3>
+        <h3>Dark Souls III</h3>
         <p>O encerramento da trilogia em 2016. Traga os Lordes de Cinza de volta aos tronos.</p>
-        <a href="ds3.html" class="botao">Ver detalhes</a>
+        <a href="history.html?history=ds3&amp;classes=ds1" class="botao">Explorar Lothric</a>
       </div>
-    </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="boss-gallery" aria-labelledby="chefes-titulo">
+      <p class="section-kicker">LENDAS À ESPERA</p>
+      <h2 id="chefes-titulo">Conheça os Chefes</h2>
+      <p>Encontros inesquecíveis que representam a escala, o mistério e o desafio de cada era.</p>
+      <div class="boss-grid">
+        <article class="boss-card">
+          <div class="boss-image">
+            <img src="img/games/ds1/cover.jpg" alt="Arte de capa de Dark Souls I">
+            <span class="boss-number">01</span>
+          </div>
+          <div class="boss-content">
+            <p class="boss-game">DARK SOULS I</p>
+            <h3>Ornstein &amp; Smough</h3>
+            <p>Os guardiões de Anor Londo transformam uma batalha em dupla num dos testes mais memoráveis de Lordran.</p>
+            <a href="history.html?history=ds1&amp;classes=ds1" class="boss-link">Conhecer Lordran <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-image">
+            <img src="img/games/ds2/cover.jpg" alt="Arte de capa de Dark Souls II">
+            <span class="boss-number">02</span>
+          </div>
+          <div class="boss-content">
+            <p class="boss-game">DARK SOULS II</p>
+            <h3>Fume Knight</h3>
+            <p>Nas profundezas da Brume Tower, Raime aguarda com golpes implacáveis e uma presença impossível de ignorar.</p>
+            <a href="history.html?history=ds2&amp;classes=ds1" class="boss-link">Conhecer Drangleic <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+        <article class="boss-card">
+          <div class="boss-image">
+            <img src="img/games/ds3/cover.jpg" alt="Arte de capa de Dark Souls III">
+            <span class="boss-number">03</span>
+          </div>
+          <div class="boss-content">
+            <p class="boss-game">DARK SOULS III</p>
+            <h3>Alma das Cinzas</h3>
+            <p>A encarnação dos que ligaram a chama reúne estilos de combate e o peso de todos os sacrifícios anteriores.</p>
+            <a href="history.html?history=ds3&amp;classes=ds1" class="boss-link">Conhecer Lothric <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <hr>
 
@@ -137,6 +183,7 @@
     <p>Visite o site oficial: <a href="https://www.bandainamcoent.com/games/dark-souls" target="_blank">Bandai Namco - Dark Souls</a></p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/components/sidebar.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
